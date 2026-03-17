@@ -1,0 +1,10 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Pacifico&display=swap');
+
+:root {
+  --bg-dark: #0a0a0c;
+  --primary-neon: #3b82f6;   /* Blue */
+  --secondary-neon: #8b5cf6; /* Purple */
+  --glass-bg: rgba(255, 255, 255, 0.03);
+  --font-main: 'Inter', sans-serif;
+  --font-handwritten: 'Pacifico', cursive;
+}

@@ -1,0 +1,23 @@
+.section {
+  @apply py-20 px-10 flex justify-center;
+  background-color: var(--bg-dark);
+}
+
+.grid {
+  @apply grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-7xl w-full;
+}
+
+.card {
+  @apply p-8 rounded-3xl border border-white/10 relative overflow-hidden;
+  background: var(--glass-bg);
+  backdrop-filter: blur(10px);
+}
+
+.card:hover {
+  border-color: var(--primary-neon);
+  box-shadow: 0 0 20px rgba(59, 130, 246, 0.2);
+}
+
+.icon { @apply text-4xl mb-4; }
+.cardTitle { @apply text-white text-xl font-bold; }
+.cardDesc { @apply text-gray-400 mt-2; }

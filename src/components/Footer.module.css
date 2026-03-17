@@ -1,0 +1,7 @@
+.footer {
+  @apply py-10 border-t border-white/5 text-center bg-[#0a0a0c];
+}
+
+.footer p {
+  @apply text-gray-500 text-sm;
+}
