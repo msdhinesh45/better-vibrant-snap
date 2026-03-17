@@ -1,0 +1,112 @@
+.wrapper {
+  padding: 62px 0 140px;
+}
+
+.kicker {
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: #526183;
+  font-weight: 700;
+  font-size: 0.85rem;
+}
+
+.title {
+  margin: 8px 0 0;
+  color: #101425;
+  font-size: clamp(1.8rem, 4.5vw, 2.9rem);
+}
+
+.subtitle {
+  margin: 10px auto 0;
+  max-width: 620px;
+  color: #677188;
+}
+
+.reviewSection {
+  margin-top: 24px;
+}
+
+.sectionTitle {
+  margin: 0;
+  color: #101425;
+  font-size: clamp(1.4rem, 3.4vw, 2.1rem);
+}
+
+.reviewGrid {
+  margin-top: 18px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.reviewCard {
+  text-align: left;
+  border: 1px solid #dce3f0;
+  border-radius: 16px;
+  background: #ffffff;
+  padding: 16px;
+}
+
+.reviewStars {
+  margin: 0;
+  color: #e39b03;
+  letter-spacing: 0.12em;
+  font-size: 0.9rem;
+}
+
+.reviewQuote {
+  margin: 8px 0 0;
+  color: #2d3650;
+  line-height: 1.42;
+}
+
+.reviewName {
+  margin: 12px 0 0;
+  color: #121a2f;
+  font-weight: 700;
+}
+
+.reviewRole {
+  margin: 4px 0 0;
+  color: #6a7388;
+  font-size: 0.88rem;
+}
+
+.workflowSection {
+  margin-top: 44px;
+}
+
+.workflowGrid {
+  margin-top: 18px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.workflowCard {
+  text-align: left;
+  border: 1px solid #dce3f0;
+  border-radius: 16px;
+  padding: 18px;
+  background: linear-gradient(145deg, #ffffff, #f7f9ff);
+}
+
+.workflowCard h3 {
+  margin: 0;
+  color: #101a2e;
+  font-size: 1.05rem;
+}
+
+.workflowCard p {
+  margin: 8px 0 0;
+  color: #667189;
+  line-height: 1.45;
+}
+
+@media (max-width: 980px) {
+  .reviewGrid,
+  .workflowGrid {
+    grid-template-columns: 1fr;
+  }
+}

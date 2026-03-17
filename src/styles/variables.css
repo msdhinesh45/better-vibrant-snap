@@ -1,10 +1,14 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Pacifico&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Outfit:wght@400;500;600;700;800&display=swap');
 
 :root {
-  --bg-dark: #0a0a0c;
-  --primary-neon: #3b82f6;   /* Blue */
-  --secondary-neon: #8b5cf6; /* Purple */
-  --glass-bg: rgba(255, 255, 255, 0.03);
-  --font-main: 'Inter', sans-serif;
-  --font-handwritten: 'Pacifico', cursive;
+  --bg-page: #f3f4f8;
+  --surface: #ffffff;
+  --text-main: #0a0b14;
+  --text-muted: #626779;
+  --line-soft: #e2e6ef;
+  --primary-neon: #2962f2;
+  --secondary-neon: #ef7fd5;
+  --glass-bg: rgba(255, 255, 255, 0.82);
+  --font-main: 'Outfit', sans-serif;
+  --font-handwritten: 'Caveat', cursive;
 }
